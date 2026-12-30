@@ -1,3 +1,26 @@
+## event_camera_codecs (lyrical) - 3.0.1-1
+
+The packages in the `event_camera_codecs` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --ros-distro lyrical event_camera_codecs` on `Wed, 30 Dec 2026 16:57:49 -0000`
+
+The `event_camera_codecs` package was released.
+
+Version of package(s) in repository `event_camera_codecs`:
+
+- upstream repository: https://github.com/ros-event-camera/event_camera_codecs.git
+- release repository: https://github.com/ros2-gbp/event_camera_codecs-release.git
+- rosdistro version: `3.0.0-3`
+- old version: `3.0.0-3`
+- new version: `3.0.1-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## event_camera_codecs (jazzy) - 3.0.1-1
 
 The packages in the `event_camera_codecs` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --ros-distro jazzy event_camera_codecs` on `Wed, 30 Dec 2026 16:56:27 -0000`
